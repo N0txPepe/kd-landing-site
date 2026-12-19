@@ -1,2 +1,4 @@
 # kd-landing-site
-Public static source for the redesigned KD landing page grok.me launch. Does not replace https://thisystem.vercel.app/hk/kd/
+
+Redesigned KD one-to-one trading education landing page for grok.me launch.
+This does not replace https://thisystem.vercel.app/hk/kd/.
