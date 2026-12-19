@@ -1,22 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { Noto_Sans_TC, Noto_Serif_TC } from "next/font/google";
 import "./globals.css";
 import { MobileCtaBar } from "@/components/MobileCtaBar";
 import { ProgressBar } from "@/components/ProgressBar";
-
-const notoSans = Noto_Sans_TC({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-noto-sans",
-  display: "swap",
-});
-
-const notoSerif = Noto_Serif_TC({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-noto-serif",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "KD 一對一教學｜入場前，先有一套方法",
@@ -36,10 +21,19 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="zh-HK"
-      className={`${notoSans.variable} ${notoSerif.variable}`}
-    >
+    <html lang="zh-HK">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body className="font-sans pb-24 lg:pb-0">
         <a
           href="#main"

@@ -4,6 +4,8 @@
 
 :root {
   color-scheme: dark;
+  --font-noto-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-noto-serif: "Noto Serif TC", "Songti TC", serif;
 }
 
 html {
