@@ -6,5 +6,5 @@ out/
 !.env.example
 .vercel
 serve.js
-assets/
+/assets/
 .turbo
