@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.tools/
+.env*
+!.env.example
+.vercel
+serve.js
+assets/
+.turbo
